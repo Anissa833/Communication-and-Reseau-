@@ -1,0 +1,42 @@
+Nov 19 09:14:08.894 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Nov 19 09:14:08.894 HYPERVISOR: Started on IP = localhost, TCP port = 58939.
+Nov 19 09:14:09.395 HYPERVISOR: exec_cmd: hypervisor version 
+Nov 19 09:14:09.395 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\STAR\GNS3\projects\projet (2) (1)\project-files\dynamips 
+Nov 19 09:14:09.395 GENERAL: working_dir=C:\Users\STAR\GNS3\projects\projet (2) (1)\project-files\dynamips
+Nov 19 09:14:09.395 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\STAR\GNS3\projects\projet (2) (1)\project-files\dynamips\57ac34de-a381-4e61-8e3d-27cd4ce6038f 
+Nov 19 09:14:09.395 GENERAL: working_dir=C:\Users\STAR\GNS3\projects\projet (2) (1)\project-files\dynamips\57ac34de-a381-4e61-8e3d-27cd4ce6038f
+Nov 19 09:14:09.395 HYPERVISOR: exec_cmd: vm create Marketing 1 c7200 
+Nov 19 09:14:09.410 VM: VM Marketing created.
+Nov 19 09:14:09.410 HYPERVISOR: exec_cmd: vm set_con_tcp_port Marketing 5007 
+Nov 19 09:14:09.410 HYPERVISOR: exec_cmd: c7200 get_mac_addr Marketing 
+Nov 19 09:14:09.410 HYPERVISOR: exec_cmd: vm get_status Marketing 
+Nov 19 09:14:09.410 HYPERVISOR: exec_cmd: vm slot_add_binding Marketing 0 0 C7200-IO-FE 
+Nov 19 09:14:09.410 HYPERVISOR: exec_cmd: vm set_disk0 Marketing 0 
+Nov 19 09:14:09.410 HYPERVISOR: exec_cmd: vm set_exec_area Marketing 64 
+Nov 19 09:14:09.410 HYPERVISOR: exec_cmd: vm set_ios Marketing C:/Users/STAR/GNS3/images/IOS/c7200-adventerprisek9-mz.152-4.S6.image 
+Nov 19 09:14:09.410 HYPERVISOR: exec_cmd: c7200 set_mac_addr Marketing ca01.671c.0000 
+Nov 19 09:14:09.410 HYPERVISOR: exec_cmd: vm set_nvram Marketing 512 
+Nov 19 09:14:09.410 HYPERVISOR: exec_cmd: vm set_ram Marketing 512 
+Nov 19 09:14:09.410 HYPERVISOR: exec_cmd: vm get_status Marketing 
+Nov 19 09:14:09.410 HYPERVISOR: exec_cmd: vm slot_add_binding Marketing 1 0 PA-2FE-TX 
+Nov 19 09:14:09.410 HYPERVISOR: exec_cmd: vm get_status Marketing 
+Nov 19 09:14:09.410 HYPERVISOR: exec_cmd: vm slot_add_binding Marketing 2 0 PA-2FE-TX 
+Nov 19 09:14:16.705 HYPERVISOR: exec_cmd: nio create_udp udp-107a0b9c-30ce-400d-9fda-9be382809ed9 10002 127.0.0.1 10003 
+Nov 19 09:14:16.953 HYPERVISOR: exec_cmd: vm slot_add_nio_binding Marketing 0 0 udp-107a0b9c-30ce-400d-9fda-9be382809ed9 
+Nov 19 09:14:16.953 HYPERVISOR: exec_cmd: vm get_status Marketing 
+Nov 19 09:14:19.260 HYPERVISOR: exec_cmd: nio create_udp udp-90a37382-1dbe-437f-a62e-d91b94128c60 10046 127.0.0.1 10047 
+Nov 19 09:14:19.260 HYPERVISOR: exec_cmd: vm slot_add_nio_binding Marketing 1 0 udp-90a37382-1dbe-437f-a62e-d91b94128c60 
+Nov 19 09:14:19.260 HYPERVISOR: exec_cmd: vm get_status Marketing 
+Nov 19 09:15:00.945 HYPERVISOR: exec_cmd: vm get_status Marketing 
+Nov 19 09:15:00.945 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding Marketing 0 0 
+Nov 19 09:15:00.945 HYPERVISOR: exec_cmd: nio delete udp-107a0b9c-30ce-400d-9fda-9be382809ed9 
+Nov 19 09:15:00.992 HYPERVISOR: exec_cmd: vm get_status Marketing 
+Nov 19 09:15:00.992 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding Marketing 1 0 
+Nov 19 09:15:01.008 HYPERVISOR: exec_cmd: nio delete udp-90a37382-1dbe-437f-a62e-d91b94128c60 
+Nov 19 09:15:01.246 HYPERVISOR: exec_cmd: vm get_status Marketing 
+Nov 19 09:15:01.246 HYPERVISOR: exec_cmd: vm extract_config Marketing 
+Nov 19 09:15:01.246 HYPERVISOR: exec_cmd: vm delete Marketing 
+Nov 19 09:15:01.246 VM: VM Marketing destroyed.
+Nov 19 09:15:01.246 HYPERVISOR: exec_cmd: hypervisor stop 
+Nov 19 09:15:01.726 HYPERVISOR: Stopped.
+Nov 19 09:15:01.726 GENERAL: reset done.
